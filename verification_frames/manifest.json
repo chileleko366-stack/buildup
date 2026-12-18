@@ -45,8 +45,8 @@
       "midpoint_timestamp_s": 10.875,
       "content_type": "real photo",
       "source": "pixabay",
-      "background_asset_url": "https://pixabay.com/get/g906557b4590332a8a46cad591b390111a16eaf341a023bae6eac20fcc341c3296ce9d6bafe23cab34d44facb5fe4a57671ac4be0ceb5f7006b6fe69ffa821224_1280.jpg",
-      "background_sourcing_status": "accepted: confidence 0.67 >= threshold 0.5",
+      "background_asset_url": "https://pixabay.com/get/gae3e1f89fa5eb4c3639e52f5051288c9990a3dc1e9324da1604eabfe12e3ec028be741d42900a98c30d737060a0c7b9842e02577be036ef4a159ff1e2e434807_1280.jpg",
+      "background_sourcing_status": "accepted: confidence 1.00 >= threshold 0.5",
       "frame_file": "ch1_beat_02_context-2.png"
     },
     {
@@ -60,7 +60,7 @@
       "midpoint_timestamp_s": 14.708,
       "content_type": "real photo",
       "source": "pixabay",
-      "background_asset_url": "https://pixabay.com/get/gd73d9dd83dd62f524658ee97cb110c0c0aff18e510dd9a22c00c7ec1715e94e2d2b43d500b9f6df95626a387587627fd0617b3042ab930865c2c5bcda303dbb1_1280.jpg",
+      "background_asset_url": "https://pixabay.com/get/gbddc6b40f64dc84e5e853bd900207ffa45c8c2eb88ce5badf6aea5870ba617bfd6d7c8baae7f6d3dfab355263b2f6a8afff20ad7092e791865741c79ea147220_1280.jpg",
       "background_sourcing_status": "accepted: confidence 0.60 >= threshold 0.5",
       "frame_file": "ch1_beat_03_context-3.png"
     },
@@ -150,7 +150,7 @@
       "midpoint_timestamp_s": 35.958,
       "content_type": "real photo",
       "source": "pixabay",
-      "background_asset_url": "https://pixabay.com/get/g1b60b55ce10ce6d81435731b0f634e9865b76f8d1d2d174c22a2bb17ab3fb3c86a97043514be378ab14026c9a2bfd66f4d6bc4b6d530afa6fc18e021995e2bf8_1280.jpg",
+      "background_asset_url": "https://pixabay.com/get/gf27f7364ea048db58c6a3fc652c4a1cf43777b232d327e371f0af0131b0afea0c4d2e9c691b774a2b5defa8edf4632c455b063a59cab02c7349040bb967bd176_1280.jpg",
       "background_sourcing_status": "accepted: confidence 0.67 >= threshold 0.5",
       "frame_file": "ch1_beat_09_escalation-2.png"
     },
@@ -180,7 +180,7 @@
       "midpoint_timestamp_s": 41.417,
       "content_type": "real photo",
       "source": "pixabay",
-      "background_asset_url": "https://pixabay.com/get/gc637a190f887511328aa72a4d5ceb3c1b7afc2510bec7781a140f30b322bdafeb191870477ba5146438f4cf4475e6a00ca8a8d39d8bf3eee1fa177e4e4954959_1280.jpg",
+      "background_asset_url": "https://pixabay.com/get/g5047a4d32e4ec1dd93a3c76b18bb225bd1ce53ef91b70fe4cf1972cc1ba5610a4a1ad476ae249a0dfa3db5b908b49f2d15e0d2ac0641c8c8a1004123183a1816_1280.jpg",
       "background_sourcing_status": "accepted: confidence 0.50 >= threshold 0.5",
       "frame_file": "ch1_beat_11_resolution-1.png"
     },
